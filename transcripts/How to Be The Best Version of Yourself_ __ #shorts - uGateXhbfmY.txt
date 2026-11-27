@@ -1,0 +1,1 @@
+Pizza base will also give you an objective version of the food object inside, with judgments like this.
